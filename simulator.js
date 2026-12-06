@@ -95,7 +95,7 @@
     function addFood(foodId, announce) {
       if (!foodsById.has(foodId)) return;
       if (selectedIds.length >= 10) {
-        if (showToast) showToast("1食に追加できる食材は最大10品までです");
+        if (showToast) showToast("1食に追加できる食材は最大10品まで");
         return;
       }
       selectedIds.push(foodId);
@@ -330,7 +330,7 @@
 
       // Render tray
       if (items.length === 0) {
-        trayEl.innerHTML = `<p style="color: var(--ink-muted); font-size: 0.86rem; margin: 16px 0; text-align: center;">食材が未選択です。上のプルダウンまたはGI値一覧から追加してください。</p>`;
+        trayEl.innerHTML = `<p style="color: var(--ink-muted); font-size: 0.86rem; margin: 16px 0; text-align: center;">食材が未選択。上のプルダウンまたはGI値一覧から追加</p>`;
       } else {
         trayEl.innerHTML = items
           .map((f, i) => {
@@ -397,7 +397,7 @@
       // Verdict box
       verdictEl.classList.remove("is-warn", "is-alert");
       if (items.length === 0) {
-        verdictEl.innerHTML = "プリセットを選ぶか、気になる食材を追加して食後の血糖推移と疲労耐性をチェックしてみましょう。";
+        verdictEl.innerHTML = "プリセットを選ぶか食材を追加して、食後の血糖推移と疲労耐性を確認";
       } else {
         const missing = PILLARS.filter((p) => !m.covered.has(p.key));
         const missingText =
@@ -405,21 +405,21 @@
             ? `<br><span style="font-size:0.83rem;">不足している抗疲労の柱：<strong>${missing
                 .map((x) => `${x.label}（例：${x.suggest}）`)
                 .join(" ／ ")}</strong></span>`
-            : `<br><span style="font-size:0.83rem;"><strong>5大抗疲労栄養素をすべて網羅！</strong>持続エネルギーと回復力の両面で理想的な構成です。</span>`;
+            : `<br><span style="font-size:0.83rem;"><strong>5大抗疲労栄養素をすべて網羅！</strong>持続エネルギーと回復力の両面で理想的な構成。</span>`;
 
         if (m.peakBg >= 165 || m.fatigueScore < 55) {
           verdictEl.classList.add("is-alert");
           verdictEl.innerHTML =
             `<strong>血糖値スパイク＆疲労リスク高め：</strong> 推定ピークが <strong>${m.peakBg} mg/dL</strong> 付近まで急上昇し、` +
-            (m.dipDepth >= 6 ? "食後1〜2時間後に反応性の眠気・だるさが起きやすい構成です。" : "インスリン分泌に負担がかかりやすい構成です。") +
-            ` 主食を「もち麦ごはん」「十割そば」へ替えるか、下の「ベジファースト・お酢・食後歩行」をチェックして変化を比べてみてください。${missingText}`;
+            (m.dipDepth >= 6 ? "食後1〜2時間後に反応性の眠気・だるさが起きやすい構成。" : "インスリン分泌に負担がかかりやすい構成。") +
+            ` 主食を「もち麦ごはん」「十割そば」へ替えるか、下の「ベジファースト・お酢・食後歩行」をチェックして変化を比較。${missingText}`;
         } else if (m.peakBg >= 140 || m.fatigueScore < 78) {
           verdictEl.classList.add("is-warn");
           verdictEl.innerHTML =
-            `<strong>まずまずのバランス（もう一歩で理想）：</strong> 推定ピークは <strong>${m.peakBg} mg/dL</strong>。海藻・野菜を最初に食べる、またはたんぱく質・クエン酸を1品足すと午後の集中力がさらに安定します。${missingText}`;
+            `<strong>まずまずのバランス（もう一歩で理想）：</strong> 推定ピークは <strong>${m.peakBg} mg/dL</strong>。海藻・野菜を最初に食べる、またはたんぱく質・クエン酸を1品足すと午後の集中力がさらに安定する。${missingText}`;
         } else {
           verdictEl.innerHTML =
-            `<strong>疲れにくい理想的な低GI献立です！</strong> 推定ピークは <strong>${m.peakBg} mg/dL</strong> の安定エネルギー帯に収まり、食後の眠気や夕方のガス欠を起こしにくい構成です。${missingText}`;
+            `<strong>疲れにくい理想的な低GI献立</strong> 推定ピークは <strong>${m.peakBg} mg/dL</strong> の安定エネルギー帯に収まり、食後の眠気や夕方のガス欠を起こしにくい構成。${missingText}`;
         }
       }
 

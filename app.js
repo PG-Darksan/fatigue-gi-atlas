@@ -142,7 +142,7 @@
       }).slice(0, 6);
 
       if (matches.length === 0) {
-        dropdown.innerHTML = `<div style="padding:12px 16px;font-size:0.84rem;color:var(--ink-muted);">一致する食材が見つかりませんでした（例：玄米、白米、そば、納豆、鶏むね肉）</div>`;
+        dropdown.innerHTML = `<div style="padding:12px 16px;font-size:0.84rem;color:var(--ink-muted);">一致する食材がない（例：玄米、白米、そば、納豆、鶏むね肉）</div>`;
         dropdown.hidden = false;
         return;
       }
@@ -403,7 +403,7 @@
         containerEl.innerHTML = `
           <div class="db-empty-state">
             <p style="font-weight:700;margin-bottom:6px;">条件に一致する食材がありません</p>
-            <p style="font-size:0.86rem;margin-bottom:14px;">検索キーワードやGI区分・カテゴリフィルターを変更してお試しください。</p>
+            <p style="font-size:0.86rem;margin-bottom:14px;">検索キーワードやGI区分・カテゴリフィルターを変更</p>
             <button type="button" class="btn btn-secondary btn-sm" id="db-reset-filters-btn">フィルターをすべてリセット</button>
           </div>
         `;
@@ -882,16 +882,16 @@
 
     function renderResult() {
       let rank = "疲労ケア見習い";
-      let comment = "まずは『主食を低GIへ＋ベジファースト』の2つだけでも意識すると午後のだるさがぐっと変わります。";
+      let comment = "まずは『主食を低GIへ＋ベジファースト』の2つを意識すると午後のだるさが変わる";
       if (score >= 9) {
         rank = "低GI＆抗疲労マスター";
-        comment = "素晴らしい知識です！GIとGLの使い分け、食べ合わせシナジーまで自在に活かせるレベルです。";
+        comment = "高得点。GIとGLの使い分け、食べ合わせシナジーまで活かせる";
       } else if (score >= 7) {
         rank = "スマート栄養プランナー";
-        comment = "実生活で疲れにくい食事をしっかり選べる高い実践力があります！調理法によるGI変化もぜひ活用してみてください。";
+        comment = "実生活で疲れにくい食事を選べる実践力がある。調理法によるGI変化も活用";
       } else if (score >= 5) {
         rank = "血糖バランス実践中";
-        comment = "基本はバッチリです。GI値一覧や献立シミュレーターで普段よく食べる食材をもう一度確認してみましょう。";
+        comment = "基本は十分。GI値一覧や献立シミュレーターで普段よく食べる食材を再確認";
       }
 
       box.innerHTML = `
