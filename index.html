@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>疲れにくい身体をつくる食材ガイド＆食材別GI値大辞典 | Fatigue &amp; GI Atlas</title>
+  <meta
+    name="description"
+    content="疲れにくい身体をつくるために摂るべき栄養素・おすすめ食材ガイドと、全130品目の食材別GI値・GL値検索データベース。疲労タイプ別診断、低GI置き換え比較、食後血糖カーブ＆1食献立シミュレーター、栄養クイズを収録。"
+  />
+  <link rel="canonical" href="https://pg-darksan.github.io/fatigue-gi-atlas/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="疲れにくい身体をつくる食材ガイド＆食材別GI値大辞典" />
+  <meta
+    property="og:description"
+    content="疲労回復に効く8大栄養素と全130品目の食材別GI値・GL値データベース。症状別おすすめ食材、低GI置き換え表、血糖カーブ＆献立シミュレーターで疲れにくい毎日へ。"
+  />
+  <meta property="og:url" content="https://pg-darksan.github.io/fatigue-gi-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/fatigue-gi-atlas/assets/hero-foods.jpg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@500&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css?v=1" />
+</head>
+<body id="top">
+  <!-- ======================================================================
+       Sticky Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" id="brand-home-link" aria-label="トップへ戻る">
+        <img src="./favicon.svg" alt="" width="34" height="34" class="brand-mark" />
+        <span class="brand-text">
+          <span class="brand-title">疲れにくい食＆GI辞典</span>
+          <span class="brand-sub">FATIGUE &amp; GI ATLAS</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインナビゲーション">
+        <a href="#anti-fatigue" class="nav-link" id="nav-fatigue-link">疲れにくい食材</a>
+        <a href="#gi-database" class="nav-link" id="nav-gi-link">GI値一覧 (130品)</a>
+        <a href="#meal-simulator" class="nav-link" id="nav-sim-link">献立シミュレーター</a>
+        <a href="#science-guide" class="nav-link" id="nav-guide-link">GI/GLの読み方</a>
+        <a href="#quiz" class="nav-link" id="nav-quiz-link">栄養クイズ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#visitor-counter-section"
+          class="header-counter"
+          id="header-visitor-counter"
+          title="サイト累計来客数を見る"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="header-counter-label">来客</span>
+          <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="header-pr-pill"
+          id="header-hisator-pr"
+          title="PR広告：HisatorNotebook 公式サイトへ"
+        >
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img src="./assets/hisator-logo.png" alt="" width="22" height="22" class="header-pr-logo" decoding="async" />
+          </picture>
+          <span class="header-pr-name">HisatorNotebook</span>
+          <span class="pr-mini-badge">PR</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="ライト／ダークテーマを切替"
+          title="ライト／ダーク表示を切替"
+        >
+          <svg id="theme-icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn mobile-menu-btn"
+          id="mobile-menu-btn"
+          aria-label="メニューを開閉"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <nav class="mobile-nav-list" aria-label="モバイルナビゲーション">
+        <a href="#anti-fatigue">疲れにくい食材＆8大栄養素</a>
+        <a href="#gi-database">全130品目 GI値・GL値一覧</a>
+        <a href="#meal-simulator">1食献立＆血糖シミュレーター</a>
+        <a href="#science-guide">GI値・GL値の読み方</a>
+        <a href="#quiz">抗疲労＆GI検定クイズ</a>
+        <a href="#visitor-counter-section">来客数カウンター</a>
+        <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook 公式サイト [PR] ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-layer" aria-hidden="true">
+        <picture>
+          <source srcset="./assets/hero-foods.webp" type="image/webp" />
+          <img
+            src="./assets/hero-foods.jpg"
+            alt=""
+            class="hero-bg-img"
+            width="1600"
+            height="900"
+            fetchpriority="high"
+          />
+        </picture>
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">EVIDENCE-BASED NUTRITION &amp; GLYCEMIC INDEX ATLAS</div>
+          <h1 class="hero-title" id="hero-heading">
+            疲れにくい身体をつくる<br />食材＆GI値大辞典
+          </h1>
+          <p class="hero-lead">
+            午後の強い眠気や夕方のガス欠、朝のだるさは「血糖値の乱高下」と「代謝を支える栄養不足」から起こります。摂るべき抗疲労食材と、日常130品目の国際基準GI値・GL値をひと目で調べられる実践ガイドです。
+          </p>
+
+          <!-- Instant GI Quick Search -->
+          <div class="hero-search-wrap">
+            <div class="hero-search-box">
+              <svg class="hero-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="hero-gi-search" class="sr-only">食材名や栄養素でGI値をクイック検索</label>
+              <input
+                type="search"
+                id="hero-gi-search"
+                class="hero-search-input"
+                placeholder="食材名でGI値を検索（例：玄米、白米、そば、納豆）"
+                autocomplete="off"
+              />
+              <button type="button" class="btn btn-primary btn-sm" id="hero-search-go-btn">一覧で検索</button>
+            </div>
+            <div class="hero-quick-results" id="hero-quick-results" hidden></div>
+          </div>
+
+          <div class="hero-cta-row">
+            <a href="#anti-fatigue" class="btn btn-primary" id="hero-cta-fatigue">疲労タイプ別に食材を選ぶ</a>
+            <a href="#gi-database" class="btn btn-secondary" id="hero-cta-gi">130品目のGI値表を見る</a>
+            <a href="#meal-simulator" class="btn btn-ghost" id="hero-cta-sim">1食献立をシミュレーション</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">130<small>品目</small></span>
+              <span class="hero-stat-label">国際基準 GI・GL 収録</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">8<small>系統</small></span>
+              <span class="hero-stat-label">抗疲労・代謝の必須栄養素</span>
+            </div>
+            <div class="hero-stat-item">
+              <span class="hero-stat-val tabular">6<small>タイプ</small></span>
+              <span class="hero-stat-label">症状別おすすめ食材診断</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-side-card" aria-label="GI値区分の目安と来客数">
+          <h2 class="side-card-title">
+            <span>GI値の目安（ブドウ糖＝100）</span>
+            <span class="tabular" style="font-size:0.73rem;color:var(--ink-muted);">国際標準</span>
+          </h2>
+
+          <div class="gi-scale-list">
+            <div class="gi-scale-row">
+              <span class="gi-badge gi-badge-low">低GI · ≤55</span>
+              <div>
+                <strong>血糖値が緩やか・疲れにくい</strong>
+                <p>玄米・もち麦・十割そば・納豆・魚肉卵・野菜・ナッツ等。主軸にしたい食材群。</p>
+              </div>
+            </div>
+            <div class="gi-scale-row">
+              <span class="gi-badge gi-badge-mid">中GI · 56–69</span>
+              <div>
+                <strong>適量と食べ合わせで安定</strong>
+                <p>雑穀米・二八そば・里芋・かぼちゃ・冷やご飯等。副菜やたんぱく質を添えて。</p>
+              </div>
+            </div>
+            <div class="gi-scale-row">
+              <span class="gi-badge gi-badge-high">高GI · ≥70</span>
+              <div>
+                <strong>急上昇しやすい・食べ方に工夫を</strong>
+                <p>温かい白米・食パン・うどん・焼き芋・菓子パン等。ベジファーストや主食置換が有効。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="side-counter-strip">
+            <div class="side-counter-box">
+              <span class="side-counter-label">サイト累計来客数</span>
+              <span class="side-counter-val tabular" id="hero-visitor-count">---</span>
+            </div>
+            <div class="side-counter-box">
+              <span class="side-counter-label">本日の来客 (JST)</span>
+              <span class="side-counter-val tabular" id="hero-today-count">---</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: 疲れにくい身体をつくる食材ガイド & 8大抗疲労栄養素
+         ==================================================================== -->
+    <section class="section" id="anti-fatigue" aria-labelledby="anti-fatigue-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 01 · ANTI-FATIGUE NUTRITION</span>
+            <h2 class="section-title" id="anti-fatigue-heading">疲れにくい身体をつくるために摂るべき食材</h2>
+            <p class="section-desc">
+              「疲れたから甘いもの・エナジードリンク」は一時的な覚醒のあと急降下を招きます。今の疲れ方に合わせて、エネルギー代謝・抗酸化・酸素運搬・血糖安定を支える食材を選びましょう。
+            </p>
+          </div>
+        </div>
+
+        <!-- Interactive Fatigue Symptom Recommender -->
+        <h3 class="sub-heading">
+          <span>あなたの疲れタイプ別・優先食材ガイド</span>
+          <small>気になる症状を選ぶと、原因とおすすめ食材が切り替わります</small>
+        </h3>
+        <div class="symptom-tabs" id="symptom-tabs" role="tablist" aria-label="疲労タイプの選択"></div>
+        <div class="symptom-panel" id="symptom-panel" role="tabpanel" aria-live="polite"></div>
+
+        <!-- 8 Core Anti-Fatigue Nutrients -->
+        <h3 class="sub-heading">
+          <span>疲れにくさを支える「8大・抗疲労栄養素」</span>
+          <small>エネルギー産生・活性酸素除去・回復の土台</small>
+        </h3>
+        <div class="nutrients-grid" id="nutrients-grid"></div>
+
+        <!-- Editorial Teishoku & Smart Synergy Combinations -->
+        <div class="synergy-showcase">
+          <div class="synergy-photo-wrap">
+            <picture>
+              <source srcset="./assets/balanced-teishoku.webp" type="image/webp" />
+              <img
+                src="./assets/balanced-teishoku.jpg"
+                alt="もち麦玄米、サバの塩焼き、豆腐とわかめの味噌汁、ほうれん草のごま和え、納豆、キウイの低GI抗疲労定食"
+                width="1280"
+                height="720"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div class="synergy-photo-caption">
+              理想の抗疲労・低GI定食モデル：もち麦玄米 × サバ × 納豆 × わかめ豆腐汁 × ほうれん草 × キウイ
+            </div>
+          </div>
+
+          <div class="synergy-body">
+            <span class="section-kicker">FOOD SYNERGY</span>
+            <h3 style="font-size:1.35rem;margin-bottom:6px;">吸収効率と持続力が跳ね上がる「最強の食べ合わせ」</h3>
+            <p style="font-size:0.88rem;color:var(--ink-secondary);margin-bottom:4px;">
+              栄養素は単体より「相性の良いパートナー」と組み合わせることで、体内での働きと血糖安定効果が格段に高まります。
+            </p>
+            <div class="synergy-list" id="synergy-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 2: 全130品目 食材別 GI値・GL値 検索データベース
+         ==================================================================== -->
+    <section class="section section-alt" id="gi-database" aria-labelledby="gi-db-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 02 · GLYCEMIC INDEX &amp; LOAD DATABASE</span>
+            <h2 class="section-title" id="gi-db-heading">全130品目 食材別 GI値・GL値データベース</h2>
+            <p class="section-desc">
+              国際基準（ブドウ糖＝100）のGI値に加え、実際の1食あたり血糖負荷を示す「GL値」・標準1食糖質量・抗疲労おすすめ度（★1〜5）を網羅。食材をクリックすると調理法によるGI変化や代替候補を確認できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="db-controls">
+          <div class="db-top-row">
+            <div class="db-search-field">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="db-search-input" class="sr-only">食材名・ひらがな・栄養素で検索</label>
+              <input
+                type="search"
+                id="db-search-input"
+                class="db-search-input"
+                placeholder="食材名・かな・栄養素で絞り込み（例：そば、ビタミンB1、鉄、クエン酸）"
+                autocomplete="off"
+              />
+              <button type="button" id="db-search-clear" class="db-clear-btn" aria-label="検索文字をクリア" hidden>×</button>
+            </div>
+
+            <label for="db-sort-select" class="sr-only">並び替え</label>
+            <select id="db-sort-select" class="db-select" aria-label="並び替え">
+              <option value="gi-asc">GI値が低い順（おすすめ）</option>
+              <option value="gi-desc">GI値が高い順</option>
+              <option value="gl-asc">GL値（1食負荷）が低い順</option>
+              <option value="fatigue-desc">抗疲労おすすめ度が高い順</option>
+            </select>
+
+            <div class="view-toggle" role="group" aria-label="表示形式の切替">
+              <button type="button" class="view-toggle-btn is-active" id="view-mode-cards" aria-pressed="true">カード表示</button>
+              <button type="button" class="view-toggle-btn" id="view-mode-table" aria-pressed="false">比較テーブル</button>
+            </div>
+          </div>
+
+          <div class="filter-pills-row" id="db-gi-pills" aria-label="GI区分で絞り込み">
+            <button type="button" class="filter-pill is-active" data-gi-filter="all">すべてのGI</button>
+            <button type="button" class="filter-pill" data-gi-filter="low">低GI（≤55）</button>
+            <button type="button" class="filter-pill" data-gi-filter="mid">中GI（56–69）</button>
+            <button type="button" class="filter-pill" data-gi-filter="high">高GI（≥70）</button>
+            <button type="button" class="filter-pill" data-gi-filter="star5">★5 抗疲労イチオシ</button>
+          </div>
+
+          <div class="filter-pills-row" id="db-cat-pills" aria-label="食品カテゴリで絞り込み"></div>
+        </div>
+
+        <div class="db-status-bar">
+          <div id="db-result-count">読み込み中…</div>
+          <span style="font-size:0.78rem;color:var(--ink-muted);">※肉・魚・卵・油脂・無糖茶など糖質ほぼ0の食品は実質GI 0として掲載</span>
+        </div>
+
+        <div id="db-results-container"></div>
+
+        <!-- Low-GI Swap Comparisons -->
+        <div class="swaps-section">
+          <h3 class="sub-heading">
+            <span>我慢せずに疲れにくくなる「低GI置き換え」ビフォーアフター</span>
+            <small>主食とおやつを1つ替えるだけで食後血糖の波が劇的に穏やかに</small>
+          </h3>
+          <div class="swaps-grid" id="swaps-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Mid-Page Sponsor PR Banner (HisatorNotebook)
+         ==================================================================== -->
+    <section class="sponsor-band" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <aside class="sponsor-card">
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img
+              src="./assets/hisator-logo.png"
+              alt="HisatorNotebook アプリアイコン"
+              width="60"
+              height="60"
+              class="sponsor-icon"
+              loading="lazy"
+              decoding="async"
+            />
+          </picture>
+          <div>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+            <h2 class="sponsor-title">日々の体調ログ・栄養リサーチも、マインドマップ＆ノートで1つに — HisatorNotebook</h2>
+            <p class="sponsor-desc">
+              マインドマップ・自由ノート・PDF書き込み・広告なしの集中動画プレイヤー・4画面分割・3大AI＆AI CLI連携まで統合した Windows / Android 向けオールインワンワークスペース。
+            </p>
+            <div class="sponsor-tags">
+              <span class="sponsor-feat-tag">マインドマップ＆ノート統合</span>
+              <span class="sponsor-feat-tag">PDF直接書込・Office編集</span>
+              <span class="sponsor-feat-tag">3大AI＆AI CLI対応</span>
+              <span class="sponsor-feat-tag">Windows / Android対応</span>
+            </div>
+          </div>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-primary"
+              id="ad-mid-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: Interactive 1-Meal GI / Blood Glucose Curve Simulator
+         ==================================================================== -->
+    <section class="section" id="meal-simulator" aria-labelledby="sim-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 03 · INTERACTIVE MEAL &amp; GLUCOSE SIMULATOR</span>
+            <h2 class="section-title" id="sim-heading">1食献立 GI・血糖値カーブ＆疲労耐性シミュレーター</h2>
+            <p class="section-desc">
+              いつもの食事や気になる食材を組み合わせて、1食の加重平均GI・合計GL・5大抗疲労栄養素の充足度、そして食後0〜180分の推定血糖カーブの変化をリアルタイムに体験できます。
+            </p>
+          </div>
+        </div>
+
+        <div class="sim-presets" id="sim-presets" aria-label="モデル献立プリセット"></div>
+
+        <div class="sim-grid">
+          <!-- Left: Food Tray & Eating Modifiers -->
+          <div class="sim-panel">
+            <div class="sim-panel-title">
+              <span>献立トレイ（最大10品）</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="sim-clear-btn">すべてクリア</button>
+            </div>
+
+            <div class="sim-add-row">
+              <label for="sim-food-select" class="sr-only">献立に追加する食材を選択</label>
+              <select id="sim-food-select" class="sim-add-select"></select>
+              <button type="button" class="btn btn-primary btn-sm" id="sim-add-btn">＋ 追加</button>
+            </div>
+
+            <div class="sim-tray" id="sim-tray" aria-live="polite"></div>
+
+            <div class="sim-modifiers">
+              <span class="meta-sublabel" style="margin-bottom:2px;">食べ方・食後習慣の工夫（チェックで血糖カーブが変化）</span>
+
+              <label class="modifier-check" for="mod-veg-first">
+                <input type="checkbox" id="mod-veg-first" />
+                <span>
+                  <strong>ベジ＆プロテインファースト</strong>
+                  <small>海藻・野菜・たんぱく質を最初に食べ、主食を後に回す（ピーク約−18%緩和モデル）</small>
+                </span>
+              </label>
+
+              <label class="modifier-check" for="mod-vinegar">
+                <input type="checkbox" id="mod-vinegar" />
+                <span>
+                  <strong>お酢・レモン汁を添える</strong>
+                  <small>酢酸・クエン酸が胃排出を緩やかにする（ピーク約−12%緩和モデル）</small>
+                </span>
+              </label>
+
+              <label class="modifier-check" for="mod-walk">
+                <input type="checkbox" id="mod-walk" />
+                <span>
+                  <strong>食後15分以内に10〜15分の軽い歩行</strong>
+                  <small>骨格筋がインスリン非依存で糖を取り込む（ピーク約−15%緩和モデル）</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Right: Live Curve, KPIs & Nutrient Coverage -->
+          <div class="sim-panel">
+            <div class="sim-kpi-grid">
+              <div class="sim-kpi">
+                <span class="sim-kpi-label">加重平均 GI</span>
+                <span class="sim-kpi-val tabular" id="sim-kpi-gi">--</span>
+                <span class="sim-kpi-sub" id="sim-kpi-gi-sub">--</span>
+              </div>
+              <div class="sim-kpi">
+                <span class="sim-kpi-label">合計 GL（糖質負荷）</span>
+                <span class="sim-kpi-val tabular" id="sim-kpi-gl">--</span>
+                <span class="sim-kpi-sub" id="sim-kpi-gl-sub">--</span>
+              </div>
+              <div class="sim-kpi">
+                <span class="sim-kpi-label">推定血糖ピーク</span>
+                <span class="sim-kpi-val tabular" id="sim-kpi-peak">--</span>
+                <span class="sim-kpi-sub" id="sim-kpi-peak-sub">mg/dL</span>
+              </div>
+              <div class="sim-kpi">
+                <span class="sim-kpi-label">疲労耐性スコア</span>
+                <span class="sim-kpi-val tabular" id="sim-kpi-score" style="color:var(--brand);">--</span>
+                <span class="sim-kpi-sub" id="sim-kpi-score-sub">/ 100点</span>
+              </div>
+            </div>
+
+            <div class="sim-chart-box">
+              <div class="sim-chart-head">
+                <strong>食後 0〜180分 推定血糖値カーブ（空腹時 90 mg/dL 基準）</strong>
+                <div class="sim-legend">
+                  <span><i class="legend-dot" style="background:var(--gi-low-bar);"></i>安定（&lt;140）</span>
+                  <span><i class="legend-dot" style="background:var(--gi-mid-bar);"></i>やや高め</span>
+                  <span><i class="legend-dot" style="background:var(--gi-high-bar);"></i>スパイク注意</span>
+                </div>
+              </div>
+              <svg
+                id="sim-glucose-svg"
+                class="sim-svg"
+                viewBox="0 0 560 232"
+                role="img"
+                aria-label="食後0分から180分の推定血糖値推移シミュレーショングラフ"
+              ></svg>
+            </div>
+
+            <div class="sim-verdict" id="sim-verdict"></div>
+
+            <div>
+              <span class="meta-sublabel">この1食でカバーできている5大抗疲労栄養素</span>
+              <div class="coverage-grid" id="sim-coverage-grid"></div>
+            </div>
+
+            <p class="sim-disclaimer">
+              ※本グラフは加重平均GI・合計GL・食べ方補正に基づく教育用シミュレーションモデルです。実際の血糖推移は体質・筋量・インスリン感受性により個人差があります。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: GI値・GL値の正しい読み方 & 時間帯ルール & 検定クイズ
+         ==================================================================== -->
+    <section class="section section-alt" id="science-guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">SECTION 04 · SCIENCE GUIDE &amp; DAILY RHYTHM</span>
+            <h2 class="section-title" id="guide-heading">GI値・GL値の正しい読み方と「疲れない1日」のリズム</h2>
+            <p class="section-desc">
+              GI値だけを見て「にんじんやすいかは食べてはいけない」と誤解していませんか？実践で本当に役立つ3つの原則と、朝・昼・間食・夜の食べ方ルールを整理しました。
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <h3>1. GI値と「GL値」は必ずセットで見る</h3>
+            <p>
+              <strong>GI値</strong>は「糖質を50g摂ったときの血糖上昇の速さ」の指数。一方、普段1回に食べる量を加味した実用指標が<strong>GL値（グリセミック負荷）</strong>です。
+            </p>
+            <div class="guide-formula">GL値 ＝ GI値 × 1食の糖質量(g) ÷ 100</div>
+            <p>
+              例：すいかはGI 76ですが水分90%で1切れの糖質が11gのため<strong>GL 8（低GL）</strong>。逆に低GIのパスタでも特盛りにするとGLが跳ね上がります。GL 10以下＝低、11〜19＝中、20以上＝高が目安です。
+            </p>
+          </article>
+
+          <article class="guide-card">
+            <h3>2. 同じ食材でも「調理法と温度」でGIが変わる</h3>
+            <p>
+              食材のGI値は固定ではありません。加熱によるでんぷんの糊化、粉砕度合い、冷却による変化で大きく上下します。
+            </p>
+            <ul style="margin:8px 0 0;padding-left:18px;font-size:0.85rem;color:var(--ink-secondary);line-height:1.7;">
+              <li><strong>冷やすと下がる：</strong>冷やご飯・冷やし芋はレジスタントスターチが増加</li>
+              <li><strong>焼き芋 vs 蒸し芋：</strong>じっくり焼くと麦芽糖が増えてGI 78へ急上昇</li>
+              <li><strong>アルデンテ：</strong>パスタは硬めに茹でるとGI 50前後をキープ</li>
+              <li><strong>精製度：</strong>白米→玄米/もち麦、白パン→全粒ライ麦で大幅低下</li>
+            </ul>
+          </article>
+
+          <article class="guide-card">
+            <h3>3. 肉・魚・卵は「GI 0（糖質ほぼ0）」が科学的事実</h3>
+            <p>
+              古いダイエット本で肉や魚に「GI 45」などと書かれていることがありますが、国際GI定義では炭水化物をほとんど含まない肉・魚・卵・油脂は単体で血糖値を直接上昇させません。
+            </p>
+            <p style="margin-top:8px;">
+              むしろ食事の序盤にたんぱく質や良質脂質を摂ることで、後から食べる主食の血糖上昇を穏やかにする<strong>「プロテインファースト」</strong>効果が得られます。
+            </p>
+          </article>
+        </div>
+
+        <h3 class="sub-heading">
+          <span>疲れにくい身体をつくる1日の食べ方タイムライン</span>
+          <small>体内時計（時間栄養学）× 血糖コントロール</small>
+        </h3>
+        <div class="timeline-grid">
+          <article class="timeline-card">
+            <span class="timeline-time">MORNING · 07:00–08:30</span>
+            <h4>朝：たんぱく質＋低GI主食</h4>
+            <p>
+              卵・納豆・魚などのトリプトファンを朝に摂ると、夜に睡眠ホルモン「メラトニン」へ変換されます。オートミールやもち麦ごはんで午前中の集中力も安定。
+            </p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-time">LUNCH · 12:00–13:30</span>
+            <h4>昼：ベジファーストで眠気防止</h4>
+            <p>
+              丼もの・麺単体は14時の強い眠気に直結。定食スタイルで海藻・サラダ・主菜から食べ始め、主食をそば・雑穀・少なめご飯にするのが鉄則です。
+            </p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-time">SNACK · 15:00–16:30</span>
+            <h4>間食：賢い低GI補食でガス欠回避</h4>
+            <p>
+              空腹を我慢し過ぎると夕食で血糖値スパイクが起きやすくなります。素焼きナッツ・高カカオチョコ・ギリシャヨーグルト・ゆで卵で穏やかに補給。
+            </p>
+          </article>
+          <article class="timeline-card">
+            <span class="timeline-time">DINNER · 19:00–21:00</span>
+            <h4>夜：消化負担を抑え回復重視</h4>
+            <p>
+              夜間はインスリン感受性が低下します。鶏むね肉・青魚・豆腐・野菜・クエン酸を中心に主食は控えめにし、就寝3時間前までに終えると朝の目覚めが一変します。
+            </p>
+          </article>
+        </div>
+
+        <!-- Quiz Subsection -->
+        <div id="quiz" style="scroll-margin-top:92px;">
+          <div class="section-header" style="justify-content:center;text-align:center;">
+            <div>
+              <span class="section-kicker">KNOWLEDGE CHECK · 10 QUESTIONS</span>
+              <h2 class="section-title" id="quiz-heading">疲れにくい食事＆GI値マスター検定</h2>
+              <p class="section-desc" style="margin-inline:auto;">
+                全20問の栄養・GI値問題プールから毎回ランダムに10問を出題します。実生活ですぐ使える知識を楽しみながら定着させましょう。
+              </p>
+            </div>
+          </div>
+
+          <div class="quiz-box" id="quiz-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Section 5: Visitor Counter & Footer (with HisatorNotebook PR Card)
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter-section">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="counter-panel" aria-labelledby="counter-heading">
+          <div class="counter-panel-head">
+            <h2 class="counter-panel-title" id="counter-heading">来客数カウンター</h2>
+            <span class="vc-status">
+              <span class="vc-status-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計取得中…</span>
+            </span>
+          </div>
+
+          <div class="counter-metrics">
+            <div class="counter-card">
+              <span class="counter-card-label">累計来客数</span>
+              <span class="counter-card-val tabular" id="footer-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">本日の来客 (JST)</span>
+              <span class="counter-card-val tabular" id="today-visitor-count">---</span>
+            </div>
+            <div class="counter-card">
+              <span class="counter-card-label">あなたの訪問回数</span>
+              <span class="counter-card-val tabular" id="personal-visit-count">1</span>
+            </div>
+          </div>
+
+          <p class="counter-note">
+            同一ブラウザセッション内の再読み込みによる重複カウントを自動で防止し、日本標準時（JST）基準で日別・累計の来客数を集計しています。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook ロゴ"
+                width="52"
+                height="52"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge" style="margin-bottom:3px;">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マップもノートも動画も1つに。マインドマップ、PDF直接書き込み、広告なしの集中動画プレイヤー、4画面分割、3大AI＆AI CLI連携まで備えた Windows / Android オールインワンワークスペース。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-primary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を開く ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="disclaimer-note">
+        <strong>栄養データ・免責事項および広告表記について：</strong>
+        本サイト掲載のGI値・GL値は国際GIデータベース（University of Sydney / Atkinson et al., 2021、ブドウ糖＝100基準）および文部科学省「日本食品標準成分表（八訂）」等の公開栄養データに基づく一般的な参考情報です。食材の品種・熟度・調理法や体質によって実際の血糖応答は変動します。糖尿病・腎臓病・鉄過剰症などの持病がある方や服薬中の方は、必ず主治医・管理栄養士の指導に従ってください。「PR」表記のリンクおよびバナーは <strong>HisatorNotebook（hisator-notebook.com）</strong> のプロモーション枠です。
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 疲れにくい食＆GI辞典（Fatigue &amp; GI Atlas）</span>
+        <div class="footer-links">
+          <a href="#top">トップへ</a>
+          <a href="#anti-fatigue">疲れにくい食材</a>
+          <a href="#gi-database">GI値一覧</a>
+          <a href="#meal-simulator">献立シミュレーター</a>
+          <a href="#quiz">栄養クイズ</a>
+          <a href="https://github.com/PG-Darksan/fatigue-gi-atlas" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook [PR] ↗</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Food Detail Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="detail-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog" id="detail-modal-dialog">
+      <div class="modal-header">
+        <div id="modal-head-content"></div>
+        <button type="button" class="icon-btn" id="modal-close-btn" aria-label="詳細を閉じる">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="app-toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js?v=1"></script>
+  <script src="./simulator.js?v=1"></script>
+  <script src="./counter.js?v=1"></script>
+  <script src="./app.js?v=1"></script>
+</body>
+</html>
