@@ -2,7 +2,7 @@
 
 疲れにくい身体をつくるために摂るべき栄養素・食材ガイドと、日常の食材130品目のGI値・GL値データベース、血糖値カーブ＆献立シミュレーター、栄養クイズをまとめた静的Webサイトです。
 
-- **公開URL (GitHub Pages):** https://pg-darksan.github.io/fatigue-gi-atlas/
+- **公開URL (GitHub Pages):** https://fatigue-gi-atlas.hisator-notebook.com/
 - **PRスポンサー:** [HisatorNotebook](https://hisator-notebook.com/)
 
 ## 主な機能
